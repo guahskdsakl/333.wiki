@@ -19,9 +19,7 @@
 </form>
                 
 
-    </div>
-    </div>
-      <input type="submit" value="确定">
+    
 <input type="text" >
         <div class="nav">
             <ul class="">
